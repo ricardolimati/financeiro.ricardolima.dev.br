@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login — Rota Financeira</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="login-body">
+  <main class="login-card">
+    <div class="login-logo">💰</div>
+    <h1>Rota Financeira</h1>
+    <p class="muted">Gestão financeira do motorista de aplicativo</p>
+    <form id="login-form">
+      <label>Usuário
+        <input type="text" id="user" autocomplete="username" required>
+      </label>
+      <label>Senha
+        <input type="password" id="pass" autocomplete="current-password" required>
+      </label>
+      <div id="login-error" class="error-box hidden"></div>
+      <button type="submit" class="btn btn-primary btn-block">Entrar</button>
+    </form>
+  </main>
+  <script>
+    document.getElementById('login-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const errBox = document.getElementById('login-error');
+      errBox.classList.add('hidden');
+      try {
+        const res = await fetch('/api/auth/login', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            user: document.getElementById('user').value,
+            pass: document.getElementById('pass').value,
+          }),
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error || 'Falha no login');
+        window.location.href = '/';
+      } catch (err) {
+        errBox.textContent = err.message;
+        errBox.classList.remove('hidden');
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "rota-financeira",
+  "version": "2.0.0",
+  "description": "Sistema de gestão financeira e caixinhas para motorista de aplicativo (Rota Pro)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.0.1",
+    "pg": "^8.13.1"
+  }
+}

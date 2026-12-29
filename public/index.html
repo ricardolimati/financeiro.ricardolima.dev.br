@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rota Financeira</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">💰 Rota Financeira</div>
+      <nav class="tabs" id="main-tabs">
+        <a href="#dashboard" data-tab="dashboard" class="tab active">Dashboard</a>
+        <a href="#importar" data-tab="importar" class="tab">Importar CSV</a>
+        <a href="#caixinhas" data-tab="caixinhas" class="tab">Caixinhas</a>
+        <a href="#distribuir" data-tab="distribuir" class="tab">Distribuir</a>
+        <a href="#relatorios" data-tab="relatorios" class="tab">Relatórios</a>
+      </nav>
+      <button class="btn btn-ghost btn-sm" id="btn-logout" title="Sair">Sair</button>
+    </div>
+  </header>
+
+  <main class="container" id="app">
+    <div class="loading">Carregando…</div>
+  </main>
+
+  <nav class="bottom-nav" id="bottom-nav">
+    <a href="#dashboard" data-tab="dashboard" class="bottom-item active"><span>📊</span>Dashboard</a>
+    <a href="#importar" data-tab="importar" class="bottom-item"><span>📥</span>Importar</a>
+    <a href="#caixinhas" data-tab="caixinhas" class="bottom-item"><span>📦</span>Caixinhas</a>
+    <a href="#distribuir" data-tab="distribuir" class="bottom-item"><span>✂️</span>Distribuir</a>
+    <a href="#relatorios" data-tab="relatorios" class="bottom-item"><span>📑</span>Relatórios</a>
+  </nav>
+
+  <div class="modal-overlay hidden" id="modal-overlay">
+    <div class="modal" id="modal">
+      <div class="modal-header">
+        <h3 id="modal-title"></h3>
+        <button class="btn-close" id="modal-close">×</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <div class="toast hidden" id="toast"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

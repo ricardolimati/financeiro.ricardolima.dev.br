@@ -1,0 +1,19 @@
+1: Data;Tipo;Categoria;Plataforma;Descrição;Corridas;Quantidade;Valor
+2: 23/12/2026;Despesa;Alimentação;;;;;-7,74
+3: 23/12/2026;Receita;Corridas;Uber;;16;;168,78
+4: 23/12/2026;Despesa;Combustível;;;;17,35 L;-65,77
+5: 23/12/2026;Receita;Corridas;Uber;;1;;17,05
+6: 23/12/2026;Despesa;Passe Motorista;;;;;-40,00
+7: 26/12/2026;Receita;Corridas;99;;12;;102,17
+8: 26/12/2026;Despesa;Alimentação;;;;;-8,53
+9: 26/12/2026;Despesa;Outros;;Aditivo;;;-24,00
+10: 26/12/2026;Receita;Corridas;Particular;Viagem particular · 14,3 km;1;;30,00
+11: 26/12/2026;Despesa;Alimentação;;;;;-2,99
+12: 26/12/2026;Receita;Corridas;99;;21;;194,55
+13: 26/12/2026;Receita;Corridas;Uber;;6;;65,18
+14: 26/12/2026;Receita;Corridas;99;;2;;24,30
+15: 26/12/2026;Despesa;Passe Motorista;;;;;-9,99
+16: 26/12/2026;Despesa;Passe Motorista;;;;;-20,44
+17: 26/12/2026;Despesa;Combustível;;;;34,54 L;-144,72
+18: 27/12/2026;Despesa;Alimentação;;;;;-9,40
+19: 27/12/2026;Receita;Corridas;99;;23;;311,21
